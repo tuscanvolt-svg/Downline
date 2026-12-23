@@ -20,5 +20,3 @@ This is a game about drowning, deep water, big machines and being hunted. Take b
 - Rock, sand and metal textures: Poly Haven, public domain.
 - Radio voice: Kokoro, Apache 2.0.
 - Made with Godot Engine.
-
-Downline is free and may not be sold.
